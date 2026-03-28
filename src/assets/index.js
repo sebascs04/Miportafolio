@@ -6,9 +6,6 @@ import worldmap from './backgrounds/world-map.png';
 import logo from './logo/logo.png';
 import logotext from './logo/textlogo.png';
 
-import sebas from './personal/sebas.png';
-
-
 import backend from './icons/backend.png';
 import ux from './icons/ux.png';
 import frontend from './icons/frontend.png';
@@ -39,17 +36,24 @@ import ReactN from './tech/ReactN.png';
 import java from './tech/java.png';
 import python from './tech/python.png';
 
-
-
+// SVG icons
+import fastapi from './tech/fastapi-original.svg';
+import docker from './tech/docker-original.svg';
+import aws from './tech/amazonwebservices-original-wordmark.svg';
+import langchain from './tech/langchain.svg';
+import dynamodb from './tech/dynamodb.svg';
+import redis from './tech/redis.svg';
+import nextjsIcon from './tech/nextjs.svg';
+import openai from './tech/openai.svg';
+import tensorflow from './tech/tensorflow.svg';
+import numpy from './tech/numpy.svg';
+import pandas from './tech/pandas.svg';
+import celery from './tech/celery.svg';
 
 import WeGo from './company/WeGo.png';
 import Sinfoto from './company/sinfoto.png';
-
-
-import TodoApp from './projects/TodoApp.png';
-import CardApp from './projects/CardApp.png'
-import SpaceApp from './projects/SpaceApp.png'
-import CountriesApp from './projects/CountriesApp.png'
+import qamaq from './company/qamaq.png';
+import cvFile from './personal/CV.docx.pdf';
 
 export {
   bwmap,
@@ -58,7 +62,6 @@ export {
   worldmap,
   logo,
   logotext,
-  sebas,
   backend,
   ux,
   frontend,
@@ -87,10 +90,20 @@ export {
   java,
   python,
   ReactN,
-  TodoApp,
-  CardApp,
-  SpaceApp,
-  CountriesApp,
+  fastapi,
+  docker,
+  aws,
+  langchain,
+  dynamodb,
+  redis,
+  nextjsIcon,
+  openai,
+  tensorflow,
+  numpy,
+  pandas,
+  celery,
   WeGo,
-  Sinfoto
+  Sinfoto,
+  qamaq,
+  cvFile,
 };

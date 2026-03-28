@@ -13,16 +13,10 @@ import {
   nodejs,
   git,
   figma,
-  CardApp,
-  TodoApp,
-  SpaceApp,
-  CountriesApp,
+  python,
   WeGo,
   Sinfoto,
-  AngularJS,
-  ReactN,
-  java,
-  python
+  qamaq,
 } from '../assets';
 
 export const navLinks = [
@@ -31,34 +25,30 @@ export const navLinks = [
     title: 'About',
   },
   {
-    id: 'projects',
-    title: 'Projects',
-  },
-  {
-    id: 'contact',
-    title: 'Contact',
+    id: 'work',
+    title: 'Experience',
   },
 ];
 
 const services = [
   {
-    title: 'Frontend Developer',
-    icon: frontend,
+    title: 'LLM Engineer',
+    icon: prototyping,
   },
   {
     title: 'Backend Developer',
     icon: backend,
   },
+  {
+    title: 'Frontend Developer',
+    icon: frontend,
+  },
 ];
 
 const technologies = [
   {
-    name: 'HTML 5',
-    icon: html,
-  },
-  {
-    name: 'CSS 3',
-    icon: css,
+    name: 'Python',
+    icon: python,
   },
   {
     name: 'JavaScript',
@@ -73,89 +63,85 @@ const technologies = [
     icon: reactjs,
   },
   {
-    name: 'Redux Toolkit',
-    icon: redux,
+    name: 'Node JS',
+    icon: nodejs,
+  },
+  {
+    name: 'HTML 5',
+    icon: html,
+  },
+  {
+    name: 'CSS 3',
+    icon: css,
   },
   {
     name: 'Tailwind CSS',
     icon: tailwind,
   },
   {
-    name: 'Node JS',
-    icon: nodejs,
-  },
-  {
-    name: 'git',
+    name: 'Git',
     icon: git,
   },
   {
-    name: 'figma',
+    name: 'Redux',
+    icon: redux,
+  },
+  {
+    name: 'Figma',
     icon: figma,
   },
-  {
-    name:'AngularJS',
-    icon: AngularJS,
-  },
-  {
-    name:'React Native',
-    icon: ReactN
-  },
-  {
-    name: 'PYTHON',
-    icon: python
-  }
 ];
 
 const experiences = [
   {
+    title: 'LLM Engineer',
+    company_name: 'Qamaq Inc',
+    icon: qamaq,
+    iconBg: '#4a3490',
+    date: 'Nov 2025 - Present',
+    points: [
+      'Optimized AI agent context management, preventing quality degradation (context rot) and implementing progressive disclosure to reduce token consumption by 95%.',
+      'Advanced RAG implementation: hybrid search (keyword + semantic), reranking by real relevance, and hierarchical parent/child chunking to maximize response accuracy.',
+      'Designed multi-agent workflows with isolated contexts using ReAct, Plan-and-Execute patterns, orchestrated with LangGraph.',
+      'Built Agent Studio — internal tool for A/B prompt testing lab, RAG search optimizer, quality evaluation dashboard, post-output guardrails, model router, and per-activity parameter tuning.',
+      'Layered post-output guardrails: regex format checks → JSON schema validation → semantic hallucination detection, freeing context space by removing rules from prompts.',
+      'Implemented model routing: lightweight models for simple tasks, premium models for complex ones, significantly reducing costs.',
+      'Continuous agent evaluation: response quality metrics, hallucination rate, context utilization, and comparative A/B prompt testing.',
+      'MCP tool curation — selecting and maintaining minimal toolsets per agent, removing unnecessary tools that confuse models and waste tokens.',
+      'Automated document processing: text extraction (PDF, Word, Excel) and OCR, indexing into vector database for RAG.',
+      'Multiple backend services in Python (FastAPI): main API, file processing, async tasks (Celery), and cloud provider sync.',
+      'Data models in DynamoDB for 40+ entities. AWS integration: Lambda, SQS, S3, ECS Fargate, Redis, CloudWatch.',
+      'Frontend with Next.js, React and TypeScript. Infrastructure as code with CloudFormation and CI/CD with Bitbucket Pipelines.',
+    ],
+  },
+  {
+    title: 'Full Stack Developer',
+    company_name: 'Btsys',
+    icon: Sinfoto,
+    iconBg: '#4a3490',
+    date: 'Sep 2024 - Jul 2025',
+    points: [
+      'Developed and improved two web applications for a notary in Ecuador using PHP, JavaScript, HTML, CSS and OOP with PDO.',
+      'Migrated legacy PHP codebase to PDO, improving security, maintainability and scalability of the system.',
+      'Built a second web app from scratch connected to a mobile app, enabling clients to perform online procedures and receive real-time notifications.',
+      'Managed MariaDB database with SQLyog, optimizing queries and data administration.',
+      'Applied best practices to ensure efficient, secure and scalable systems, significantly improving user experience and notary operations.',
+    ],
+  },
+  {
     title: 'Front-End Developer Jr',
     company_name: 'WeGo',
     icon: WeGo,
-    iconBg: '#333333',
+    iconBg: '#4a3490',
     date: 'Jan 2020 - Dec 2020',
-  },
-  {
-    title: 'Full Stack Developer Jr',
-    company_name: 'BTSYS',
-    icon: Sinfoto,
-    iconBg: '#333333',
-    date: 'Sep 2024 - Present',
-  }
-];
-
-const projects = [
-  {
-    id: 'project-1',
-    name: 'To-do app',
-    description: 'The classic todo app! This app includes a dark/light theme toggle and drag and drop reordering.',
-    image: TodoApp,
-    repo: 'https://github.com/sebascs04/Frontmentor-todo',
-    demo: 'https://sebascs04.github.io/Frontmentor-todo/',
-  },
-  {
-    id: 'project-2',
-    name: 'Interactive card form',
-    description: 'This project was a great way to practice DOM manipulation and form validation while also time, put my JS, HTML and CSS Responsive skills to the test.',
-    image: CardApp,
-    repo: 'https://github.com/sebascs04/Frontmentor07',
-    demo: 'https://sebascs04.github.io/Frontmentor07/',
-  },
-  {
-    id: 'project-3',
-    name: 'Space tourism multi-page',
-    description: 'This project was one that I liked the most, since I was able to put into practice my knowledge about React Router, Framer Motion, and Responsive Design. I quite liked the space theme, I hope you like it.',
-    image: SpaceApp,
-    repo: 'https://github.com/sebascs04/Frontmentor08',
-    demo: 'https://sebascs04.github.io/Frontmentor08/',
-  },
-  {
-    id: 'project-4',
-    name: 'Rest countries API page',
-    description: 'Project based on the consumption of APIS to create a country search engine that includes a ark/light theme toggle.',
-    image: CountriesApp,
-    repo: 'https://github.com/sebascs04/Frontmentor09',
-    demo: 'https://sebascs04.github.io/Frontmentor09/',
+    points: [
+      'Developed web application for urban transport startup using ReactJS, React Hooks and RxJS.',
+      'Implemented REST APIs, Promises and RxJS, ensuring seamless frontend-backend communication.',
+      'Applied Atomic Design, Clean Code and Domain-Driven Design (DDD) for modular, maintainable and scalable code.',
+      'Added new features to the platform and improved its performance.',
+      'Used GitHub for version control and collaborative development.',
+    ],
   },
 ];
 
-export { services, technologies, experiences, projects };
+export { services, technologies, experiences };
