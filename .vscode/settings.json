@@ -1,0 +1,25 @@
+{
+  "restoreTerminals.runOnStartup": true,
+  "restoreTerminals.terminals": [
+    {
+      "splitTerminals": [
+        {
+          "name": "Claude 1",
+          "commands": ["claude --resume"]
+        },
+        {
+          "name": "Claude 2",
+          "commands": ["claude --resume"]
+        }
+      ]
+    },
+    {
+      "splitTerminals": [
+        {
+          "name": "FrontEnd",
+          "commands": ["npm run dev"]
+        }
+      ]
+    }
+  ]
+}

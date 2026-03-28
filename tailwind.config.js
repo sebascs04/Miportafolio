@@ -1,0 +1,62 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  mode: 'jit',
+  theme: {
+    extend: {
+      colors: {
+        primary: '#2d1b69',
+        secondary: '#d4c6ff',
+        tertiary: '#3d2a7a',
+        'black-100': '#261555',
+        'black-200': '#1f1048',
+        'white-100': '#f3f3f3',
+        flashWhite: '#2d1b69',
+        platinum: '#3d2a7a',
+        platinumLight: '#352065',
+        timberWolf: '#f0ecff',
+        taupe: '#c8bfe8',
+        silver: '#ddd6f5',
+        dim: '#a89dd0',
+        battleGray: '#c084fc',
+        french: '#a855f7',
+        night: '#2d1b69',
+        jet: '#3d2a7a',
+        jetLight: '#4a3490',
+        jetGray: '#9990bb',
+        richBlack: '#261555',
+        eerieBlack: '#f0ecff',
+        onyx: '#a855f7',
+      },
+      boxShadow: {
+        card: '0px 35px 120px -15px rgba(124, 58, 237, 0.3)',
+        cardLight: '0px 19px 38px rgba(124, 58, 237, 0.15), 0px 15px 12px rgba(124, 58, 237, 0.1)',
+      },
+      screens: {
+        xs: '450px',
+        sm: '640px',
+        md: '768px',
+        xmd: '900px',
+        lg: '1025px',
+        xl: '1280px',
+        '2xl': '1536px',
+        '3xl': '1800px',
+      },
+      backgroundImage: {
+        hero: 'linear-gradient(135deg, rgba(45,27,105,1) 0%, rgba(45,27,105,0.95) 50%, rgba(168,85,247,0.15) 100%)',
+        'hero-mobile':
+          'linear-gradient(180deg, rgba(45,27,105,1) 0%, rgba(45,27,105,0.95) 60%, rgba(168,85,247,0.2) 100%)',
+      },
+      fontFamily: {
+        arenq: ['Arenq'],
+        beckman: ['Space Grotesk', 'sans-serif'],
+        mova: ['Space Grotesk', 'sans-serif'],
+        overcameBold: ['Space Grotesk', 'sans-serif'],
+        overcameOutline: ['Space Grotesk', 'sans-serif'],
+        poppins: ['Space Grotesk', 'sans-serif'],
+        mono: ['JetBrains Mono', 'monospace'],
+      },
+    },
+  },
+  plugins: [],
+};
