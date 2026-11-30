@@ -14,7 +14,6 @@ import {
   git,
   figma,
   python,
-  WeGo,
   Sinfoto,
   qamaq,
 } from '../assets';
@@ -100,18 +99,16 @@ const experiences = [
     iconBg: '#4a3490',
     date: 'Nov 2025 - Present',
     points: [
-      'Optimized AI agent context management, preventing quality degradation (context rot) and implementing progressive disclosure to reduce token consumption by 95%.',
-      'Advanced RAG implementation: hybrid search (keyword + semantic), reranking by real relevance, and hierarchical parent/child chunking to maximize response accuracy.',
-      'Designed multi-agent workflows with isolated contexts using ReAct, Plan-and-Execute patterns, orchestrated with LangGraph.',
-      'Built Agent Studio — internal tool for A/B prompt testing lab, RAG search optimizer, quality evaluation dashboard, post-output guardrails, model router, and per-activity parameter tuning.',
-      'Layered post-output guardrails: regex format checks → JSON schema validation → semantic hallucination detection, freeing context space by removing rules from prompts.',
-      'Implemented model routing: lightweight models for simple tasks, premium models for complex ones, significantly reducing costs.',
-      'Continuous agent evaluation: response quality metrics, hallucination rate, context utilization, and comparative A/B prompt testing.',
-      'MCP tool curation — selecting and maintaining minimal toolsets per agent, removing unnecessary tools that confuse models and waste tokens.',
-      'Automated document processing: text extraction (PDF, Word, Excel) and OCR, indexing into vector database for RAG.',
-      'Multiple backend services in Python (FastAPI): main API, file processing, async tasks (Celery), and cloud provider sync.',
-      'Data models in DynamoDB for 40+ entities. AWS integration: Lambda, SQS, S3, ECS Fargate, Redis, CloudWatch.',
+      'Optimized AI agent context: prevented quality degradation from instruction overload (context rot) and implemented on-demand loading (progressive disclosure), reducing token consumption by 95%.',
+      'Advanced RAG: hybrid search (keyword + semantic), reranking by real relevance and hierarchical parent/child chunking to maximize response accuracy.',
+      'Automated document processing: text extraction (PDF, Word, Excel) and OCR, indexing the content into a vector database so agents can search and answer over it.',
+      'Multi-agent architecture with an isolated context per agent, using ReAct and Plan-and-Execute patterns, orchestrated with LangGraph.',
+      'MCP tool curation: selected and maintained the minimal toolset per agent, removing tools that confuse the model and waste tokens.',
+      'Built Agent Studio, an internal tool to measure and optimize AI agents: A/B prompt testing with metrics, continuous evaluation (response quality, hallucination rate, context usage), layered post-output guardrails (regex, JSON schema and semantic checks) and a Model Router that assigns a lightweight or premium model based on task complexity.',
+      'Continuous learning in LLM fine-tuning as part of my growth in the role.',
+      'Backend services in Python (FastAPI, Celery) and DynamoDB data models for 40+ entities, integrated with AWS (Lambda, SQS, S3, ECS Fargate, Redis, CloudWatch).',
       'Frontend with Next.js, React and TypeScript. Infrastructure as code with CloudFormation and CI/CD with Bitbucket Pipelines.',
+      'AI-assisted development (Claude) across the whole development cycle, with critical review, manual validation and my own technical judgment.',
     ],
   },
   {
@@ -121,27 +118,101 @@ const experiences = [
     iconBg: '#4a3490',
     date: 'Sep 2024 - Jul 2025',
     points: [
-      'Developed and improved two web applications for a notary in Ecuador using PHP, JavaScript, HTML, CSS and OOP with PDO.',
-      'Migrated legacy PHP codebase to PDO, improving security, maintainability and scalability of the system.',
-      'Built a second web app from scratch connected to a mobile app, enabling clients to perform online procedures and receive real-time notifications.',
-      'Managed MariaDB database with SQLyog, optimizing queries and data administration.',
-      'Applied best practices to ensure efficient, secure and scalable systems, significantly improving user experience and notary operations.',
-    ],
-  },
-  {
-    title: 'Front-End Developer Jr',
-    company_name: 'WeGo',
-    icon: WeGo,
-    iconBg: '#4a3490',
-    date: 'Jan 2020 - Dec 2020',
-    points: [
-      'Developed web application for urban transport startup using ReactJS, React Hooks and RxJS.',
-      'Implemented REST APIs, Promises and RxJS, ensuring seamless frontend-backend communication.',
-      'Applied Atomic Design, Clean Code and Domain-Driven Design (DDD) for modular, maintainable and scalable code.',
-      'Added new features to the platform and improved its performance.',
-      'Used GitHub for version control and collaborative development.',
+      'Designed and built from scratch the new version of a legacy web application for a notary in Ecuador (PHP with PDO, JavaScript), migrating the previous system, optimizing the MariaDB database and reducing vulnerabilities.',
     ],
   },
 ];
 
-export { services, technologies, experiences };
+const hackathons = [
+  {
+    title: 'Ignis',
+    company_name: 'NASA Space Apps Challenge · Flame in Freefall',
+    date: '2026',
+    result: 'Team lead',
+    featured: true,
+    summary:
+      'Agentic assistant that answers questions about 24 NASA microgravity combustion studies, citing its sources, and takes actions on the page itself.',
+    tags: ['Gemini', 'LangGraph', 'Weaviate', 'MCP', 'Google Cloud'],
+    points: [
+      'Led the team and directed the product and architecture of Ignis.',
+      'Designed and implemented the agentic system end to end, with AI-assisted development.',
+      'Agent with function calling on Gemini (Vertex AI) and guided flows with LangGraph.',
+      'Hybrid RAG in Weaviate over 23,810 passages.',
+      'Public MCP server with 14 tools, schema-validated outputs and 70 automated tests.',
+      'Deployed and operated on Google Cloud (Cloud Run, Compute Engine with Docker).',
+    ],
+  },
+  {
+    title: 'Trato',
+    company_name: 'PayPal AI Hackathon',
+    date: '2026',
+    result: 'Team lead',
+    featured: true,
+    summary:
+      'AI agents turn client conversations into agreements and addenda with verbatim citations to the documents, and manage payments, refunds and disputes with PayPal.',
+    tags: ['LangGraph', 'Gemini', 'Weaviate', 'Neo4j', 'PayPal'],
+    points: [
+      'Led the team and built the backend and the AI layer of Trato, with AI-assisted development.',
+      '8 agentic workflows in LangGraph on Gemini, with schema-validated outputs.',
+      'Multi-tenant hybrid RAG in Weaviate and a project graph in Neo4j.',
+      'End-to-end PayPal integration: Orders, Invoicing with Agent Toolkit, Refunds, Disputes and signed webhooks.',
+      'Reduced per-PDF verification from about 2 minutes to 18 seconds.',
+      'Integrated and optimized the live meeting assistant built by a teammate.',
+      'Deployed on Google Cloud.',
+    ],
+  },
+  {
+    title: 'exoScope',
+    company_name: 'NASA Space Apps Challenge',
+    date: '2025',
+    result: 'Lima winner · Global nominee',
+    summary:
+      'Web platform that classifies exoplanets with AI using data from the Kepler, K2 and TESS missions.',
+    points: [
+      'Challenge: A World Away: Hunting for Exoplanets with AI.',
+      'Built the frontend and the backend of exoScope, a web platform that classifies exoplanets with AI using data from the Kepler, K2 and TESS missions.',
+      'Winner of the Lima region and nominated globally.',
+    ],
+  },
+  {
+    title: 'WattSafe',
+    company_name: 'ULatinHack',
+    date: '2025',
+    result: '2nd place',
+    summary:
+      'Real-time energy monitoring with smart plugs to anticipate consumption and reduce CO₂ emissions, integrated with the SAP ecosystem.',
+    points: [
+      'Part of the team that built WattSafe, a project to improve energy consumption efficiency.',
+      'Used smart plugs for real-time monitoring, to anticipate consumption and help reduce CO₂ emissions.',
+      'Worked on the integration with the SAP ecosystem.',
+      '2nd place at the event.',
+    ],
+  },
+  {
+    title: 'Datafest',
+    company_name: 'Universidad ESAN & BCP · Best Channel to Contact',
+    date: '2025',
+    result: 'Participant',
+    summary:
+      '24-hour data competition solving a real business challenge from the banking sector with predictive modeling and data analysis.',
+    points: [
+      'Challenge: Best Channel to Contact.',
+      '24-hour competition organized by Universidad ESAN and BCP, analyzing large volumes of data to solve a real business challenge from the banking sector.',
+      'Handled data cleaning and exploratory data analysis (EDA) for the team: identified which variables influenced the outcome and evaluated results with a confusion matrix.',
+    ],
+  },
+  {
+    title: 'Pacífico Seguros',
+    company_name: 'Hackathon',
+    date: '2023',
+    result: 'Top 8',
+    summary:
+      'Developer in a hackathon organized by Pacífico Seguros. My team placed among the top 8 groups, standing out for innovation and presentation.',
+    points: [
+      'Took part as a developer in a hackathon organized by Pacífico Seguros.',
+      'My team placed among the top 8 groups, standing out for the innovation and presentation of our solution.',
+    ],
+  },
+];
+
+export { services, technologies, experiences, hackathons };

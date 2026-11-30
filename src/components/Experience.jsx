@@ -4,7 +4,7 @@ import { styles } from '../styles';
 import { experiences } from '../constants';
 import { fadeIn, textVariant } from '../utils/motion';
 
-const ExperienceModal = ({ experience, onClose }) => {
+export const ExperienceModal = ({ experience, onClose }) => {
   return (
     <AnimatePresence>
       {experience && (
@@ -21,7 +21,7 @@ const ExperienceModal = ({ experience, onClose }) => {
         animate={{ opacity: 1, scale: 1, y: 0 }}
         exit={{ opacity: 0, scale: 0.9, y: 20 }}
         transition={{ duration: 0.25 }}
-        className="relative bg-jet p-8 rounded-2xl w-full max-w-2xl z-10 border border-french/20 max-h-[85vh] overflow-y-auto"
+        className="relative bg-[#0a0a0f]/85 backdrop-blur-xl p-8 rounded-2xl w-full max-w-2xl z-10 border border-french/25 shadow-[0_4px_40px_rgba(168,85,247,0.25)] max-h-[85vh] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}>
         <button
           onClick={onClose}
@@ -29,14 +29,16 @@ const ExperienceModal = ({ experience, onClose }) => {
           ✕
         </button>
 
-        <div className="flex items-center gap-4 mb-6">
-          <div className="w-14 h-14 rounded-xl bg-jetLight flex items-center justify-center overflow-hidden shrink-0">
-            <img
-              src={experience.icon}
-              alt={experience.company_name}
-              className="w-10 h-10 object-contain"
-            />
-          </div>
+        <div className="flex items-center gap-4 mb-6 pr-8">
+          {experience.icon && (
+            <div className="w-14 h-14 rounded-xl bg-jet/40 flex items-center justify-center overflow-hidden shrink-0">
+              <img
+                src={experience.icon}
+                alt={experience.company_name}
+                className="w-10 h-10 object-contain"
+              />
+            </div>
+          )}
           <div>
             <h3 className="text-white text-[24px] font-bold font-poppins">
               {experience.title}
@@ -44,10 +46,15 @@ const ExperienceModal = ({ experience, onClose }) => {
             <p className="text-battleGray text-[16px] font-poppins">
               {experience.company_name} · {experience.date}
             </p>
+            {experience.result && (
+              <p className="text-secondary text-[13px] font-poppins font-medium mt-1">
+                {experience.result}
+              </p>
+            )}
           </div>
         </div>
 
-        <div className="w-full h-[1px] bg-white/30 my-4" />
+        <div className="w-full h-[1px] bg-french/20 my-4" />
 
         <ul className="space-y-3">
           {experience.points.map((point, i) => (
@@ -69,7 +76,7 @@ const ExperienceModal = ({ experience, onClose }) => {
 const ExperienceCard = ({ experience, index, onClick }) => (
   <motion.div
     variants={fadeIn('up', 'spring', index * 0.2, 0.75)}
-    className="group rounded-2xl bg-jet/40
+    className="group rounded-2xl bg-jet/40 backdrop-blur-md
       shadow-[0_2px_15px_rgba(168,85,247,0.1)]
       hover:shadow-[0_4px_25px_rgba(168,85,247,0.2)] transition-all duration-300
       cursor-pointer hover:bg-jet/60"
