@@ -1,7 +1,8 @@
 import { BrowserRouter } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import About from './components/About';
+import About, { Skills } from './components/About';
 import Experience from './components/Experience';
+import Hackathons from './components/Hackathons';
 import Hero from './components/Hero';
 import aiBg from './assets/backgrounds/original-44dc7d8383528a28513e6919782b26dd.gif';
 
@@ -38,6 +39,24 @@ const App = () => {
               </div>
             </motion.div>
 
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
+              className="pb-12">
+              <Skills />
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
+              className="pb-12">
+              <Hackathons />
+            </motion.div>
+
             <motion.footer
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
@@ -45,7 +64,7 @@ const App = () => {
               transition={{ duration: 0.6 }}
               className="py-8 border-t border-french/15 flex sm:flex-row flex-col justify-between items-center gap-4">
               <p className="text-taupe text-[13px] font-poppins">
-                © 2025 Sebastian Campos Salcedo
+                © 2026 Sebastian Campos Salcedo
               </p>
               <a href="mailto:sebastiancamsal2021@gmail.com"
                 className="text-secondary text-[13px] font-poppins hover:text-white transition">

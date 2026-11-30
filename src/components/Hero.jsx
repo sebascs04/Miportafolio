@@ -33,7 +33,7 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.4 }}
             className="flex flex-wrap justify-center gap-3 max-w-[600px]">
-            {['Context Engineering', 'RAG', 'Multi-Agent', 'LangGraph', 'FastAPI', 'AWS', 'Vibe Coding'].map((tag, i) => (
+            {['Context Engineering', 'RAG', 'Multi-Agent', 'LangGraph', 'FastAPI', 'AWS', 'AI-Assisted Development'].map((tag, i) => (
               <motion.span
                 key={tag}
                 initial={{ opacity: 0, scale: 0.8 }}
